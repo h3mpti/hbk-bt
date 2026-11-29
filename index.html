@@ -34,16 +34,49 @@
 </header>
 
 <section id="rules" style="border-top:0;padding-top:8px">
-  <div class="kicker">The short version</div>
-  <h2>Six rules for every hunt</h2>
+  <div class="kicker">Our rules · <span class="trapName">Bear Trap 1</span></div>
+  <h2>Seven rules for every hunt</h2>
   <ol class="rules">
-    <li><b>Only leaders on the list start rallies.</b> Everyone else joins. Our stats only count when we lead, so the strongest accounts lead.</li>
-    <li><b>Joiners: your first hero is the only one that counts.</b> Put Chenko, Amadeus, Yeonwoo, Amane or Margot in slot 1. No good hero? Join with no hero.</li>
-    <li><b>Send mostly archers.</b> The bear never hits back, so we don't need an infantry wall. Follow the ratio your leader posts.</li>
-    <li><b>Respect the troop cap.</b> If the leader sets a cap per joiner, send exactly that, so 14 people fit, not 6.</li>
-    <li><b>Join the rally that needs you</b>, starting from the top of the open list, not always the biggest name.</li>
-    <li><b>Come home, rejoin, repeat.</b> No stamina, no losses. The more rallies we fill in 30 minutes, the more damage.</li>
+    <li><b>Only leaders on the list start rallies</b>, in waves. Everyone else joins. Our stats only count when we lead, so the strongest accounts lead.</li>
+    <li><b>Join from the top of the rally list down.</b> No cherry-picking: don't skip rallies to join the biggest names. Each rally has 15 spots, and a full rally beats two half-empty ones.</li>
+    <li><b>Respect the caps.</b> Leaders send <b id="ruleLeaderMarch">100K</b>. Joiners send exactly the leader's joiner cap (see the <a href="#list">leader list</a>), so all 15 spots fill.</li>
+    <li><b>Slot 1 hero: Chenko, Amadeus, Yeonwoo, Amane or Margot</b>, or troops only. Heroes in slots 2 and 3 only add march size.</li>
+    <li><b>About 5K infantry per march, the rest mostly archers.</b> Plan your marches with the <a href="#calc">formation planner</a> before the hunt.</li>
+    <li><b>Come home, rejoin the next wave.</b> When your march returns, fill the newest open rallies, top down.</li>
+    <li><b>Save your formations as presets</b> before the hunt so every rejoin takes seconds.</li>
   </ol>
+
+  <h3>The wave system</h3>
+  <div class="grid two">
+    <div class="card">
+      <p style="margin-top:0">Leaders don't all open at once. They open in waves, about 90 seconds apart (timer shown is the hunt timer counting down):</p>
+      <div class="table-wrap"><table id="waveTable"><thead><tr><th>Wave</th><th>Opens at</th><th>Leaders</th></tr></thead><tbody></tbody></table></div>
+      <p style="font-size:.9rem;color:var(--muted);margin-bottom:0">When wave 1's joiners come home, they fill wave 2's rallies, and so on. Opening in waves spreads joiners evenly instead of leaving late rallies half empty. Community guides space rallies about 60–90 seconds apart.<sup class="src"><a href="#s7">7</a></sup></p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">How many leaders per wave?</h3>
+      <p style="margin-top:0;font-size:.95rem">A wave only works if there are enough joiner marches to fill it. Each rally needs 14 joiners.</p>
+      <div class="row3">
+        <div class="field"><label for="wpJoiners">Active joiners</label><input id="wpJoiners" type="number" min="0" value="40"></div>
+        <div class="field"><label for="wpMarches">Marches each</label><input id="wpMarches" type="number" min="1" max="6" value="3"></div>
+        <div class="field"><label for="wpLeaders">Leaders</label><input id="wpLeaders" type="number" min="1" value="9"></div>
+      </div>
+      <div id="wpOut" class="note good" style="margin-bottom:0"></div>
+    </div>
+  </div>
+  <h3>How these rules compare with the guides</h3>
+  <p>These rules started as Bear Trap 2's rules. Here's how each one holds up against community guides, and what we changed for Bear Trap 1, where we have fewer top players.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Rule</th><th>What the guides say</th><th>For Bear Trap 1</th></tr></thead>
+    <tbody>
+      <tr><td>Waves 90 s apart</td><td><span class="tag s">Matches</span> Rallies spaced about 60–90 s, not all at once.<sup class="src"><a href="#s1">1</a>,<a href="#s7">7</a></sup></td><td>Keep. Wave size depends on how many joiners are online (planner above).</td></tr>
+      <tr><td>Join top down, no cherry-picking</td><td><span class="tag s">Matches</span> Join the topmost open rally so rallies fill in order.<sup class="src"><a href="#s6">6</a></sup></td><td>Keep.</td></tr>
+      <tr><td>Leader 100K, joiners 62K</td><td><span class="tag s">Matches</span> Cap = (rally capacity − leader march) ÷ joiners.<sup class="src"><a href="#s7">7</a></sup> 100K + 14 × 62K = 968K, so 62K is right for a rally capacity of about 968K.</td><td>Adapt. Each leader's cap is worked out from <i>their</i> rally capacity in the leader list.</td></tr>
+      <tr><td>Heroes Amane, Yeonwoo, Chenko or troops only</td><td><span class="tag s">Matches</span> All guides rank these top. Amadeus and Margot are just as good.<sup class="src"><a href="#s1">1</a>,<a href="#s3">3</a>,<a href="#s6">6</a></sup> Mixing 2 Lethality + 2 Attack heroes is about 12.5% better.<sup class="src"><a href="#s3">3</a></sup></td><td>Keep, and add Amadeus and Margot.</td></tr>
+      <tr><td>5K infantry per march</td><td><span class="tag s">Matches</span> Community tests keep about 5K infantry. Tested, not official.<sup class="src"><a href="#s6">6</a>,<a href="#s7">7</a></sup></td><td>Keep.</td></tr>
+      <tr><td>Presets 5/10/55, 5/15/50, 5/25/40, 5/30/35 (K)</td><td><span class="tag b">Partly</span> The first two (about 80% and 70% archers) match guide ratios. The last two are only 50–57% archers, less than any guide recommends after Gen 1.<sup class="src"><a href="#s1">1</a>,<a href="#s6">6</a></sup> They also add up to 70K, which is more than the 62K cap.</td><td>Replace with the formation planner: it spreads your archers evenly over all your marches, and fits the cap.</td></tr>
+    </tbody>
+  </table></div>
 </section>
 
 <!-- ===================================================== BASICS -->
@@ -239,7 +272,7 @@
     <div class="card">
       <h3>During the hunt</h3>
       <ol>
-        <li>Open rallies <b>in list order</b>. Don't all open at the same second, or joiners get spread thin.<sup class="src"><a href="#s1">1</a>,<a href="#s6">6</a></sup> A gap of roughly 60–90 seconds is common.<sup class="src"><a href="#s7">7</a></sup></li>
+        <li>Open rallies <b>in your wave</b>, at your wave's time (see <a href="#rules">the wave system</a>). Don't all open at the same second, or joiners get spread thin.<sup class="src"><a href="#s1">1</a>,<a href="#s6">6</a></sup> A gap of roughly 60–90 seconds is common.<sup class="src"><a href="#s7">7</a></sup></li>
         <li>Set a <b>troop cap per joiner</b> so your rally fits the most people (calculator below).<sup class="src"><a href="#s6">6</a>,<a href="#s7">7</a></sup></li>
         <li>Remove joiners with a useless slot-1 hero if better skills are waiting.<sup class="src"><a href="#s6">6</a></sup></li>
         <li>Relaunch as soon as your march is home. In the last minutes, only open rallies that can land before the timer ends.<sup class="src"><a href="#s7">7</a></sup></li>
@@ -291,12 +324,12 @@
 <section id="list">
   <div class="kicker">Rally leaders</div>
   <h2>Leader list</h2>
-  <p>Sorted by last bear damage, then power. "Opens" is this hunt's opening order after rotation. Updated <b id="listUpdated">–</b>, rotation <b id="listRotation">–</b>.</p>
+  <p>Sorted by last bear damage, then power. "Opens" is this hunt's opening order after rotation, grouped into waves. "Joiner cap" is what each joiner sends to that leader so all 15 spots fill. Updated <b id="listUpdated">–</b>, rotation <b id="listRotation">–</b>.</p>
   <div class="seg" id="trapFilter" style="margin-bottom:8px">
-    <button data-trap="all" class="on">All</button><button data-trap="1">Trap 1</button><button data-trap="2">Trap 2</button>
+    <button data-trap="1" class="on">Trap 1</button><button data-trap="2">Trap 2</button><button data-trap="all">All</button>
   </div>
   <div class="table-wrap"><table id="leaderTable">
-    <thead><tr><th class="num">Opens</th><th>Leader</th><th class="num">Last bear dmg (M)</th><th class="num">Power (M)</th><th>Archers</th><th>Heroes</th><th>Trap</th><th>Notes</th></tr></thead>
+    <thead><tr><th class="num">Opens</th><th>Wave</th><th>Leader</th><th class="num">Joiner cap</th><th class="num">Last bear dmg (M)</th><th class="num">Power (M)</th><th>Archers</th><th>Heroes</th><th>Trap</th><th>Notes</th></tr></thead>
     <tbody></tbody>
   </table></div>
   <p style="font-size:.9rem;color:var(--muted)">To update: edit <code>data/leaders.js</code> on GitHub (pencil icon), change the numbers, commit. The site updates in a minute or two. There is no public Kingshot API for player power, so numbers are entered by hand from the in-game rankings.</p>
@@ -304,29 +337,64 @@
 
 <!-- ===================================================== CALCULATOR -->
 <section id="calc">
-  <div class="kicker">Calculator</div>
-  <h2>How much should I send?</h2>
-  <p>Fill in what you see in game. It works out your troop cap, your split, and which hero to put in slot 1. It uses the community ratios above, so treat it as a starting point and check the march preview.</p>
+  <div class="kicker">Formation planner</div>
+  <h2>Plan your marches before the hunt</h2>
+  <p>Enter the troops you actually have and how many marches you send at once. You get one formation per march: how many infantry, cavalry and archers, and which hero goes in slot 1. Save them as presets in game. Your settings are remembered on this device.</p>
 
   <div class="calc">
     <div class="card">
       <div class="field">
         <label>I am</label>
-        <div class="seg" id="roleSeg"><button data-role="joiner" class="on">Joining a rally</button><button data-role="leader">Leading a rally</button></div>
+        <div class="seg" id="roleSeg"><button data-role="joiner" class="on">Joining rallies</button><button data-role="leader">Leading a rally</button></div>
       </div>
       <div class="field">
-        <label for="gen">Hero generation of our kingdom</label>
-        <select id="gen">
-          <option value="1">Gen 1</option><option value="2">Gen 2</option><option value="3">Gen 3</option>
-          <option value="4" selected>Gen 4</option><option value="5">Gen 5</option><option value="6">Gen 6</option><option value="7">Gen 7+</option>
-        </select>
+        <label>Troops I have (highest tier)</label>
+        <div class="row3">
+          <input id="haveInf" type="number" min="0" step="1000" value="30000" aria-label="Infantry">
+          <input id="haveCav" type="number" min="0" step="1000" value="60000" aria-label="Cavalry">
+          <input id="haveArc" type="number" min="0" step="1000" value="150000" aria-label="Archers">
+        </div>
+        <span class="hint">Infantry · Cavalry · Archers</span>
+      </div>
+      <div class="field joinerOnly">
+        <label for="marches">Marches I send at once</label>
+        <input id="marches" type="number" min="1" max="6" value="3">
+        <span class="hint">Troops come home and rejoin the next wave, so plan for the marches you send at the same time.</span>
+      </div>
+      <div class="field joinerOnly">
+        <label for="cap">Joiner cap</label>
+        <input id="cap" type="number" min="0" step="1000" value="62000">
+        <span class="hint">From the leader list or the leader's message. 0 = no cap.</span>
+      </div>
+      <div class="field joinerOnly">
+        <label for="march">My max march size</label>
+        <input id="march" type="number" min="0" step="1000" value="120000">
+        <span class="hint">Shown on the deploy screen with 3 heroes selected.</span>
+      </div>
+      <div class="field leaderOnly hidden">
+        <label for="leaderMarch">My own march</label>
+        <input id="leaderMarch" type="number" min="0" step="1000" value="100000">
+        <span class="hint">Alliance rule: leaders send 100K so joiners get more room.</span>
+      </div>
+      <div class="field leaderOnly hidden">
+        <label for="rallyCap">My rally capacity</label>
+        <input id="rallyCap" type="number" min="0" step="1000" value="968000">
+      </div>
+      <div class="field leaderOnly hidden">
+        <label for="joiners">Joiner spots to fill</label>
+        <input id="joiners" type="number" min="1" max="14" value="14">
       </div>
       <div class="field">
-        <label for="ratioMode">Troop ratio</label>
+        <label for="infPer">Infantry per march</label>
+        <input id="infPer" type="number" min="0" step="500" value="5000">
+        <span class="hint">Alliance rule and community tests: about 5K.</span>
+      </div>
+      <div class="field">
+        <label for="ratioMode">Cavalry vs archers for the rest</label>
         <select id="ratioMode">
-          <option value="auto">Common start for this generation</option>
-          <option value="safe">10 / 10 / 80 (safe all-round)</option>
-          <option value="cav">5 / 25 / 70 (strong cavalry)</option>
+          <option value="auto">Common start for our generation</option>
+          <option value="safe">Like 10 / 10 / 80 (safe all-round)</option>
+          <option value="cav">Like 5 / 25 / 70 (strong cavalry)</option>
           <option value="custom">Leader posted a ratio</option>
         </select>
       </div>
@@ -336,36 +404,11 @@
         <div class="field"><label for="rArc">Arc %</label><input id="rArc" type="number" min="0" max="100" value="80"></div>
       </div>
       <div class="field">
-        <label for="march">My max march size</label>
-        <input id="march" type="number" min="0" step="1000" value="120000">
-        <span class="hint">The number on the deploy screen with 3 heroes selected.</span>
-      </div>
-      <div class="field leaderOnly hidden">
-        <label for="rallyCap">My rally capacity</label>
-        <input id="rallyCap" type="number" min="0" step="1000" value="1100000">
-        <span class="hint">Total troops the rally can hold.</span>
-      </div>
-      <div class="field joinerOnly">
-        <label for="cap">Troop cap the leader set (0 = none)</label>
-        <input id="cap" type="number" min="0" step="1000" value="0">
-      </div>
-      <div class="field leaderOnly hidden">
-        <label for="joiners">Joiner spots to fill</label>
-        <input id="joiners" type="number" min="1" max="14" value="14">
-        <span class="hint">Usually 14 joiners + you = 15.</span>
-      </div>
-      <div class="field">
-        <label>Troops I have available (highest tier)</label>
-        <div class="row3">
-          <input id="haveInf" type="number" min="0" step="1000" value="50000" aria-label="Infantry">
-          <input id="haveCav" type="number" min="0" step="1000" value="80000" aria-label="Cavalry">
-          <input id="haveArc" type="number" min="0" step="1000" value="400000" aria-label="Archers">
-        </div>
-        <span class="hint">Infantry · Cavalry · Archers</span>
-      </div>
-      <div class="field joinerOnly">
-        <label for="marches">Marches I can send at once</label>
-        <input id="marches" type="number" min="1" max="6" value="3">
+        <label for="gen">Hero generation of our kingdom</label>
+        <select id="gen">
+          <option value="1">Gen 1</option><option value="2">Gen 2</option><option value="3">Gen 3</option>
+          <option value="4" selected>Gen 4</option><option value="5">Gen 5</option><option value="6">Gen 6</option><option value="7">Gen 7+</option>
+        </select>
       </div>
       <div class="field joinerOnly">
         <label>Heroes I own (for slot 1)</label>
@@ -374,19 +417,19 @@
     </div>
 
     <div class="card" id="out">
-      <div class="kicker">Send per rally</div>
+      <div class="kicker" id="outKicker">Your formations</div>
       <div class="result-big" id="outTotal">–</div>
-      <div class="bar" id="outBar"></div>
-      <div class="legend"><span><i style="background:#6b7a8f"></i>Infantry</span><span><i style="background:#b5803a"></i>Cavalry</span><span><i style="background:#3f8a5c"></i>Archers</span></div>
+      <div class="hint" id="outSub" style="color:var(--muted);font-size:.9rem"></div>
       <div class="table-wrap"><table>
-        <thead><tr><th>Troop</th><th class="num">%</th><th class="num">Send</th></tr></thead>
+        <thead><tr><th>Formation</th><th>Slot 1</th><th class="num">Inf</th><th class="num">Cav</th><th class="num">Arc</th><th class="num">Total</th></tr></thead>
         <tbody id="outTable"></tbody>
       </table></div>
-      <div id="outNotes"></div>
+      <div class="bar" id="outBar"></div>
+      <div class="legend"><span><i style="background:#6b7a8f"></i>Infantry</span><span><i style="background:#b5803a"></i>Cavalry</span><span><i style="background:#3f8a5c"></i>Archers</span></div>
+      <div id="outNotes" style="margin-top:12px"></div>
     </div>
   </div>
 </section>
-
 <!-- ===================================================== SOURCES -->
 <section id="sources">
   <div class="kicker">Sources</div>

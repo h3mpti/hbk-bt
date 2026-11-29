@@ -108,7 +108,7 @@ sup.src a { text-decoration: none; font-size: .72em; font-weight: 600; }
 
 /* calculator */
 .calc { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-@media (max-width: 780px) { .calc { grid-template-columns: 1fr; } }
+@media (max-width: 780px) { .calc { grid-template-columns: minmax(0, 1fr); } }
 .field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
 .field label { font-weight: 600; font-size: .9rem; }
 .field .hint { font-size: .8rem; color: var(--muted); }

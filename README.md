@@ -16,7 +16,8 @@ Plain HTML, CSS and JavaScript. No build step.
 ## Updating the rally leader list
 
 1. Open `data/leaders.js` on GitHub and click the pencil icon.
-2. Change names, `power` (millions), and `lastDamage` (leader's rally damage in the last bear, in millions).
+2. Change names, `power` (millions), `rallyCap` (their rally capacity, used to work out the joiner cap), and `lastDamage` (leader's rally damage in the last bear, in millions).
+   At the top, `leaderMarch`, `leadersPerWave` and `waveStarts` set the wave system.
 3. After each hunt, add 1 to `rotation` so a different leader opens first.
 4. Update `updated` to today's date and click **Commit changes**. The site refreshes in a minute or two.
 
