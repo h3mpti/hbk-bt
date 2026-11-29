@@ -32,6 +32,10 @@ There is no public Kingshot API for player power, so the numbers are entered by 
 
 The repository must be public for Pages on a free GitHub account.
 
+## After changing style.css or app.js
+
+Browsers cache these files for about 10 minutes. When you change `style.css` or `app.js`, bump the `?v=` number on their lines in `index.html` (e.g. `style.css?v=3` → `style.css?v=4`) so everyone gets the new version right away.
+
 ## Preview locally
 
 Open `index.html` in a browser. Everything works from the file, no server needed.
