@@ -81,17 +81,39 @@
     var list = (byTrap[trapKey] || []).slice().sort(function (a, b) { return a._opens - b._opens; });
     var waves = {};
     list.forEach(function (l) { (waves[l._wave] = waves[l._wave] || []).push(l.name); });
-    var tb = $("waveTable").querySelector("tbody");
-    tb.innerHTML = "";
-    Object.keys(waves).forEach(function (w) {
-      var tr = document.createElement("tr");
-      [ "Wave " + w, waveStart(+w), waves[w].join(", ") ].forEach(function (v) {
-        var td = document.createElement("td"); td.textContent = v; tr.appendChild(td);
-      });
-      tb.appendChild(tr);
+    var box = $("waveTimeline");
+    box.innerHTML = "";
+    Object.keys(waves).forEach(function (w, i) {
+      var d = document.createElement("div");
+      d.className = "wave" + (i === 0 ? " first" : "");
+      var t = document.createElement("div"); t.className = "wave-t"; t.textContent = "Wave " + w + " · " + waveStart(+w);
+      var n = document.createElement("div"); n.className = "wave-n"; n.textContent = waves[w].join(", ");
+      d.appendChild(t); d.appendChild(n); box.appendChild(d);
     });
-    if (!list.length) tb.innerHTML = "<tr><td colspan='3'>Add leaders in data/leaders.js</td></tr>";
+    if (!list.length) box.textContent = "Add leaders in data/leaders.js";
+    var caps = list.map(joinerCap).filter(Boolean);
+    if (caps.length) {
+      var lo = Math.min.apply(null, caps), hi = Math.max.apply(null, caps);
+      $("todayCap").textContent = lo === hi ? k(lo) : k(lo) + "–" + k(hi);
+    }
+    var nh = DATA.nextHunt;
+    $("nextHunt").innerHTML = "";
+    $("nextHunt").textContent = nh ? nh : "Time TBA";
   }
+
+  /* --------------------------------------------------------------- views */
+  var VIEWS = ["today", "guide", "leaders", "planner"];
+  function route() {
+    var id = (location.hash || "#today").slice(1);
+    var target = document.getElementById(id);
+    var view = target && target.closest ? target.closest(".view") : null;
+    if (!view) { view = document.getElementById("today"); target = view; }
+    document.querySelectorAll(".view").forEach(function (v) { v.classList.toggle("active", v === view); });
+    document.querySelectorAll(".tab").forEach(function (t) { t.classList.toggle("on", t.dataset.view === view.id); });
+    if (target === view || VIEWS.indexOf(id) >= 0) window.scrollTo(0, 0);
+    else target.scrollIntoView();
+  }
+  window.addEventListener("hashchange", route);
 
   document.querySelectorAll(".trapName").forEach(function (e) { e.textContent = DATA.trapName || "Bear Trap 1"; });
   $("ruleLeaderMarch").textContent = k(LEADER_MARCH);
@@ -105,6 +127,7 @@
   });
   renderLeaders("1");
   renderWaves();
+  route();
 
   /* --------------------------------------------------------- wave planner */
   function waveCalc() {

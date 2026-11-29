@@ -34,6 +34,7 @@ window.BEAR_DATA = {
   updated: "2026-11-29",
   rotation: 0,
   trapName: "Bear Trap 1",
+  nextHunt: "",            // e.g. "Tue 19:00 UTC", shown on the Today page
   leaderMarch: 100000,
   joinerSpots: 14,
   waveStarts: ["30:00", "28:30", "27:00", "25:30"],
