@@ -34,6 +34,9 @@ window.BEAR_DATA = {
   updated: "2026-11-29",
   rotation: 0,
   trapName: "Bear Trap 1",
+  // Web app URL of the roster Google Apps Script (see roster/SETUP.md).
+  // Leave "" to hide the "Send my numbers" box on the planner.
+  rosterUrl: "",
   nextHunt: "",            // e.g. "Tue 19:00 UTC", shown on the Today page
   leaderMarch: 100000,
   joinerSpots: 14,

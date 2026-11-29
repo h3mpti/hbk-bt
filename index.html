@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="data/leaders.js?v=3"></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="data/leaders.js?v=4"></script>
 </head>
 <body>
 <div class="app">
@@ -404,6 +404,20 @@
   <h2>Plan your marches before the hunt</h2>
   <p>Enter the troops you actually have and how many marches you send at once. You get one formation per march: how many infantry, cavalry and archers, and which hero goes in slot 1. Save them as presets in game. Your settings are remembered on this device.</p>
 
+  <div class="card imp" id="importBox">
+    <div class="kicker">Fill in from screenshots</div>
+    <h3>Let the planner read your numbers</h3>
+    <ol class="imp-steps">
+      <li><b>Troops:</b> tap your profile picture (top left), then <b>Troops</b>. Stay on the <b>All</b> tab and take a screenshot. <span class="hint">German: Schwadronvorschau, tab „Alle“.</span></li>
+      <li><b>March size:</b> start any march, pick your 3 heroes, and take a screenshot before you send. <span class="hint">German: Einsetzen.</span></li>
+      <li><b>Rally leaders:</b> open your own rally in Alliance → War, tap the flag icon top right, and screenshot the <b>Rally bonus</b> window. <span class="hint">German: Rallybonus.</span></li>
+    </ol>
+    <label class="imp-pick"><input type="file" id="importFiles" accept="image/*" multiple> Choose screenshots</label>
+    <p class="hint">Your screenshots stay on your phone. They are read right here and never uploaded. Works in any game language.</p>
+    <div class="note" id="importStatus" hidden></div>
+    <div id="importReview"></div>
+  </div>
+
   <div class="calc">
     <div class="card">
       <div class="field">
@@ -491,12 +505,23 @@
       <div id="outNotes" style="margin-top:12px"></div>
     </div>
   </div>
+  <div class="card imp" id="sendBox">
+    <div class="kicker">Optional</div>
+    <h3>Send my numbers to the planners</h3>
+    <p class="hint">Sends your in-game name, troop counts, march size, rally capacity and heroes from the planner above. Only Max and the R4s who plan the trap can see them. Your screenshots are never sent.</p>
+    <div class="row3">
+      <div class="field"><label for="sendName">In-game name</label><input id="sendName" type="text" maxlength="30" autocomplete="nickname"></div>
+      <div class="field"><label for="sendCode">Alliance code</label><input id="sendCode" type="password" maxlength="40" autocomplete="off"><span class="hint">Ask in alliance chat.</span></div>
+    </div>
+    <button class="small" type="button" id="sendBtn">Send</button> <span class="hint" id="sendMsg"></span>
+  </div>
 </section>
 </div>
 
 <footer>Made for HBK, Kingdom 2525. Fan-made, not affiliated with Kingshot or Century Games.</footer>
 </main>
 </div>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
+<script src="import.js?v=4"></script>
 </body>
 </html>
