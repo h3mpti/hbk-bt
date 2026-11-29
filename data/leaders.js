@@ -39,10 +39,10 @@ window.BEAR_DATA = {
   waveStarts: ["30:00", "28:30", "27:00", "25:30"],
   leadersPerWave: 2,
   leaders: [
-    { name: "Leader A", power: 180.0, rallyCap: 1100000, lastDamage: 0, archerTier: "T10", leadHeroes: "Amadeus, Petra, Rosa", trap: 1, notes: "placeholder" },
-    { name: "Leader B", power: 165.0, rallyCap: 968000, lastDamage: 0, archerTier: "T10", leadHeroes: "Amadeus, Petra, Rosa", trap: 1, notes: "placeholder" },
-    { name: "Leader C", power: 150.0, rallyCap: 968000, lastDamage: 0, archerTier: "T9",  leadHeroes: "Zoe, Petra, Rosa",     trap: 1, notes: "placeholder" },
-    { name: "Leader D", power: 140.0, rallyCap: 968000, lastDamage: 0, archerTier: "T9",  leadHeroes: "Zoe, Petra, Rosa",     trap: 2, notes: "placeholder" },
+    { name: "Leader A", power: 180.0, rallyCap: 1100000, lastDamage: 0, archerTier: "T10", leadHeroes: "Amadeus, Hilde, Marlin", trap: 1, notes: "placeholder" },
+    { name: "Leader B", power: 165.0, rallyCap: 968000, lastDamage: 0, archerTier: "T10", leadHeroes: "Amadeus, Hilde, Marlin", trap: 1, notes: "placeholder" },
+    { name: "Leader C", power: 150.0, rallyCap: 968000, lastDamage: 0, archerTier: "T9",  leadHeroes: "Zoe, Jabel, Quinn",     trap: 1, notes: "placeholder" },
+    { name: "Leader D", power: 140.0, rallyCap: 968000, lastDamage: 0, archerTier: "T9",  leadHeroes: "Zoe, Jabel, Quinn",     trap: 2, notes: "placeholder" },
     { name: "Leader E", power: 130.0, rallyCap: 968000, lastDamage: 0, archerTier: "T9",  leadHeroes: "Zoe, Jabel, Quinn",    trap: 2, notes: "placeholder" },
     { name: "Leader F", power: 120.0, rallyCap: 968000, lastDamage: 0, archerTier: "T8",  leadHeroes: "Howard, Jabel, Quinn", trap: 2, notes: "placeholder" }
   ]

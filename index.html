@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HBK Bear Trap Guide</title>
   <meta name="description" content="Bear Trap guide for HBK, Kingshot Kingdom 2525: heroes, troop ratios, rally leader list, send calculator and fair joining rules.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="data/leaders.js"></script>
 </head>
@@ -12,7 +15,7 @@
 
 <nav class="topnav">
   <div class="inner">
-    <a class="brand" href="#top">🐻 HBK Bear Trap</a>
+    <a class="brand" href="#top">⚔ HBK Bear Trap</a>
     <a class="link" href="#basics">Basics</a>
     <a class="link" href="#heroes">Heroes</a>
     <a class="link" href="#troops">Troops</a>
@@ -28,6 +31,23 @@
 
 <main id="top">
 <header class="hero">
+  <svg class="scenery" viewBox="0 0 1000 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="840" cy="34" r="18" fill="#f6e2a8" opacity=".9"/>
+    <path d="M0 95 Q120 60 250 88 T520 80 T800 86 T1000 70 V130 H0Z" fill="#4a3a52" opacity=".7"/>
+    <g fill="#2a1a12">
+      <rect x="600" y="58" width="16" height="50"/><polygon points="596,58 620,58 608,40"/>
+      <rect x="620" y="76" width="70" height="32"/>
+      <rect x="690" y="46" width="20" height="62"/><polygon points="686,46 714,46 700,24"/>
+      <rect x="710" y="76" width="60" height="32"/>
+      <rect x="770" y="62" width="16" height="46"/><polygon points="766,62 790,62 778,44"/>
+      <path d="M620 76h10v-6h10v6h10v-6h10v6h10v-6h10v6h0z"/>
+      <path d="M710 76h10v-6h10v6h10v-6h10v6h10v-6h10v6z"/>
+      <path d="M648 108v-16a7 7 0 0 1 14 0v16z" fill="#c58a4a" opacity=".5"/>
+    </g>
+    <g stroke="#2a1a12" stroke-width="2"><line x1="700" y1="24" x2="700" y2="8"/><line x1="608" y1="40" x2="608" y2="28"/></g>
+    <path d="M701 8h22l-6 5 6 5h-22z" fill="#a8301f"/><path d="M609 28h14l-4 4 4 4h-14z" fill="#d4a23a"/>
+    <path d="M0 112 Q200 92 420 108 T820 104 T1000 98 V130 H0Z" fill="#1f140d"/>
+  </svg>
   <div class="kicker">Kingshot · Kingdom 2525 · <span id="allianceTag">HBK</span></div>
   <h1>Bear Trap: more damage, fairly shared</h1>
   <p class="lead">Every rally we fill with the right heroes and the right troops adds damage for the whole alliance. This page explains what matters, who leads, how much each of us should send, and how to join so everyone gets a fair share.</p>
@@ -40,7 +60,7 @@
     <li><b>Only leaders on the list start rallies</b>, in waves. Everyone else joins. Our stats only count when we lead, so the strongest accounts lead.</li>
     <li><b>Join from the top of the rally list down.</b> No cherry-picking: don't skip rallies to join the biggest names. Each rally has 15 spots, and a full rally beats two half-empty ones.</li>
     <li><b>Respect the caps.</b> Leaders send <b id="ruleLeaderMarch">100K</b>. Joiners send exactly the leader's joiner cap (see the <a href="#list">leader list</a>), so all 15 spots fill.</li>
-    <li><b>Slot 1 hero: Chenko, Amadeus, Yeonwoo, Amane or Margot</b>, or troops only. Heroes in slots 2 and 3 only add march size.</li>
+    <li><b>Slot 1 hero: Chenko, Amadeus, Yeonwoo or Amane</b>, or troops only. Heroes in slots 2 and 3 only add march size.</li>
     <li><b>About 5K infantry per march, the rest mostly archers.</b> Plan your marches with the <a href="#calc">formation planner</a> before the hunt.</li>
     <li><b>Come home, rejoin the next wave.</b> When your march returns, fill the newest open rallies, top down.</li>
     <li><b>Save your formations as presets</b> before the hunt so every rejoin takes seconds.</li>
@@ -72,7 +92,7 @@
       <tr><td>Waves 90 s apart</td><td><span class="tag s">Matches</span> Rallies spaced about 60–90 s, not all at once.<sup class="src"><a href="#s1">1</a>,<a href="#s7">7</a></sup></td><td>Keep. Wave size depends on how many joiners are online (planner above).</td></tr>
       <tr><td>Join top down, no cherry-picking</td><td><span class="tag s">Matches</span> Join the topmost open rally so rallies fill in order.<sup class="src"><a href="#s6">6</a></sup></td><td>Keep.</td></tr>
       <tr><td>Leader 100K, joiners 62K</td><td><span class="tag s">Matches</span> Cap = (rally capacity − leader march) ÷ joiners.<sup class="src"><a href="#s7">7</a></sup> 100K + 14 × 62K = 968K, so 62K is right for a rally capacity of about 968K.</td><td>Adapt. Each leader's cap is worked out from <i>their</i> rally capacity in the leader list.</td></tr>
-      <tr><td>Heroes Amane, Yeonwoo, Chenko or troops only</td><td><span class="tag s">Matches</span> All guides rank these top. Amadeus and Margot are just as good.<sup class="src"><a href="#s1">1</a>,<a href="#s3">3</a>,<a href="#s6">6</a></sup> Mixing 2 Lethality + 2 Attack heroes is about 12.5% better.<sup class="src"><a href="#s3">3</a></sup></td><td>Keep, and add Amadeus and Margot.</td></tr>
+      <tr><td>Heroes Amane, Yeonwoo, Chenko or troops only</td><td><span class="tag s">Matches</span> All guides rank these top. Amadeus is just as good.<sup class="src"><a href="#s1">1</a>,<a href="#s3">3</a>,<a href="#s6">6</a></sup> Mixing 2 Lethality + 2 Attack heroes is about 12.5% better.<sup class="src"><a href="#s3">3</a></sup></td><td>Keep, and add Amadeus.</td></tr>
       <tr><td>5K infantry per march</td><td><span class="tag s">Matches</span> Community tests keep about 5K infantry. Tested, not official.<sup class="src"><a href="#s6">6</a>,<a href="#s7">7</a></sup></td><td>Keep.</td></tr>
       <tr><td>Presets 5/10/55, 5/15/50, 5/25/40, 5/30/35 (K)</td><td><span class="tag b">Partly</span> The first two (about 80% and 70% archers) match guide ratios. The last two are only 50–57% archers, less than any guide recommends after Gen 1.<sup class="src"><a href="#s1">1</a>,<a href="#s6">6</a></sup> They also add up to 70K, which is more than the 62K cap.</td><td>Replace with the formation planner: it spreads your archers evenly over all your marches, and fits the cap.</td></tr>
     </tbody>
@@ -120,20 +140,19 @@
   <div class="kicker">Heroes</div>
   <h2>Which heroes to use</h2>
 
+  <div class="note good">Our server is on <b>Gen 2</b>, so this section only lists Gen 1 and Gen 2 heroes. We'll extend it when Gen 3 arrives.</div>
+
   <h3>As a rally leader (starter)</h3>
   <p>Leaders use all 9 skills, so you want three heroes whose skills all add damage: one per troop type. Defensive skills are wasted because the bear never attacks.<sup class="src"><a href="#s5">5</a></sup></p>
   <div class="table-wrap"><table>
-    <thead><tr><th>Generation</th><th>Best line-up</th><th>Free-to-play line-up</th></tr></thead>
+    <thead><tr><th>Slot</th><th>Best (Gen 2)</th><th>Free-to-play</th></tr></thead>
     <tbody>
-      <tr><td>Gen 1</td><td>Amadeus, Jabel, Saul (or Quinn)</td><td>Howard, Jabel, Quinn</td></tr>
-      <tr><td>Gen 2</td><td>Amadeus, Hilde, Marlin</td><td>Zoe, Jabel, Quinn</td></tr>
-      <tr><td>Gen 3</td><td>Amadeus, Petra, Marlin</td><td>Zoe, Petra, Quinn</td></tr>
-      <tr><td>Gen 4–5</td><td>Amadeus, Petra, Rosa</td><td>Zoe, Petra, Rosa</td></tr>
-      <tr><td>Gen 6</td><td>Amadeus, Petra, Yang</td><td>Zoe, Petra, Rosa</td></tr>
-      <tr><td>Gen 7</td><td>Amadeus (or strong Helga), Ava, Yang or Wee &amp; Woo</td><td>Best developed infantry, cavalry and archer heroes</td></tr>
+      <tr><td>Infantry</td><td><b>Amadeus</b> (or a well-built Helga)</td><td>Howard, later Zoe</td></tr>
+      <tr><td>Cavalry</td><td><b>Hilde</b> or Jabel</td><td>Jabel</td></tr>
+      <tr><td>Archer</td><td><b>Marlin</b> (Gen 2), or Saul</td><td>Quinn</td></tr>
     </tbody>
   </table></div>
-  <p style="font-size:.9rem;color:var(--muted)">Table from <a href="#s3">[3]</a>, Gen 7 from <a href="#s5">[5]</a> and <a href="#s7">[7]</a>. Saul beats Quinn once he's 4 stars.<sup class="src"><a href="#s3">3</a></sup> If your Helga is well built, you can lead with Helga and let Amadeus be a joiner hero instead.<sup class="src"><a href="#s1">1</a>,<a href="#s3">3</a></sup></p>
+  <p style="font-size:.9rem;color:var(--muted)">From <a href="#s3">[3]</a>, <a href="#s6">[6]</a> and <a href="#s7">[7]</a>. Gen 1 line-ups: Amadeus, Jabel, Saul, or free-to-play Howard, Jabel, Quinn. Saul beats Quinn once he's 4 stars.<sup class="src"><a href="#s3">3</a></sup> If your Helga is well built, lead with Helga and let Amadeus be a joiner hero instead: he's one of the best joiners.<sup class="src"><a href="#s1">1</a>,<a href="#s3">3</a></sup></p>
 
   <h3>As a rally joiner</h3>
   <p><b>Only the first expedition skill (top-right) of the hero in your first slot counts.</b> Heroes in slots 2 and 3 only add march size. Hero rarity doesn't matter, only that first skill and its level.<sup class="src"><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s3">3</a>,<a href="#s6">6</a></sup></p>
@@ -141,11 +160,10 @@
     <thead><tr><th>Rank</th><th>Hero (slot 1)</th><th>First skill at level 5</th><th>Notes</th></tr></thead>
     <tbody>
       <tr><td><span class="tag s">Best</span></td><td><b>Chenko, Amadeus, Yeonwoo</b></td><td>+25% Lethality</td><td>"Lethality group". These add together.</td></tr>
-      <tr><td><span class="tag s">Best</span></td><td><b>Amane, Margot</b> (Luna in Gen 8)</td><td>+25% Attack</td><td>"Attack group". Multiplies with the Lethality group.</td></tr>
-      <tr><td><span class="tag a">Strong</span></td><td>Wee &amp; Woo, Ava, Vivian</td><td>Attack / Lethality, enemy defense down, enemy damage taken up</td><td>Later generations. Guides rank them S to A.<sup class="src"><a href="#s1">1</a>,<a href="#s5">5</a>,<a href="#s7">7</a></sup></td></tr>
+      <tr><td><span class="tag s">Best</span></td><td><b>Amane</b></td><td>+25% Attack</td><td>"Attack group". Multiplies with the Lethality group, so rallies need Amanes too.</td></tr>
       <tr><td><span class="tag a">OK</span></td><td>Hilde</td><td>+15% Attack</td><td>Only if you have nothing better.<sup class="src"><a href="#s3">3</a></sup></td></tr>
-      <tr><td><span class="tag b">Max 1 per rally</span></td><td>Marlin, Zoe, Jaeger, Petra, Rosa</td><td>Chance-based</td><td>Chance skills don't stack.<sup class="src"><a href="#s2">2</a>,<a href="#s3">3</a></sup></td></tr>
-      <tr><td><span class="tag x">Never slot 1</span></td><td>Jabel, Gordon, Edwin, Long Fei, Helga, Diana, Charles, Triton</td><td>First skill adds no bear damage</td><td>Join with <b>no hero</b> instead.<sup class="src"><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s6">6</a></sup></td></tr>
+      <tr><td><span class="tag b">Max 1 per rally</span></td><td>Marlin, Zoe</td><td>Chance-based</td><td>Chance skills don't stack.<sup class="src"><a href="#s2">2</a>,<a href="#s3">3</a></sup></td></tr>
+      <tr><td><span class="tag x">Never slot 1</span></td><td>Jabel, Helga, Gordon, Edwin, Diana</td><td>First skill adds no bear damage</td><td>Join with <b>no hero</b> instead.<sup class="src"><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s6">6</a></sup></td></tr>
     </tbody>
   </table></div>
 
@@ -154,7 +172,7 @@
     <ul>
       <li>The first four joiners each take a slot. From the fifth joiner on, a <b>higher-level</b> skill can replace a lower-level one. Ties go to whoever joined first.<sup class="src"><a href="#s1">1</a>,<a href="#s2">2</a></sup></li>
       <li>So a level 5 Chenko joining late still gets in, but a level 2 Chenko may get pushed out.</li>
-      <li><b>Mix the groups:</b> 2 Lethality + 2 Attack heroes deal about <b>12.5% more</b> than 4 of the same kind. Math: (1 + 0.5) × (1 + 0.5) = 2.25 vs 1 + 1.0 = 2.0.<sup class="src"><a href="#s3">3</a>,<a href="#s7">7</a></sup> The kingshotguide.org calculator also ranks 2× Amane + 2× Chenko as the top joiner combo.<sup class="src"><a href="#s8">8</a></sup></li>
+      <li><b>Mix the groups:</b> 2 Lethality heroes + 2 Amanes deal about <b>12.5% more</b> than 4 of the same kind. Math: (1 + 0.5) × (1 + 0.5) = 2.25 vs 1 + 1.0 = 2.0.<sup class="src"><a href="#s3">3</a>,<a href="#s7">7</a></sup> The kingshotguide.org calculator also ranks 2× Amane + 2× Chenko as the top joiner combo.<sup class="src"><a href="#s8">8</a></sup></li>
     </ul>
   </div>
 </section>
@@ -187,12 +205,10 @@
     <thead><tr><th>Stage</th><th>Common start</th><th>Also worth testing</th></tr></thead>
     <tbody>
       <tr><td>Gen 1</td><td>10 / 30 / 60</td><td>10 / 20 / 70</td></tr>
-      <tr><td>Gen 2</td><td>10 / 20 / 70</td><td>10 / 30 / 60</td></tr>
-      <tr><td>Gen 3</td><td>10 / 10 / 80</td><td>5 / 25 / 70</td></tr>
-      <tr><td>Gen 4 and later</td><td>1 / 10 / 89</td><td>10 / 10 / 80, or 5 / 25 / 70 if cavalry is strong</td></tr>
+      <tr><td><b>Gen 2 (us)</b></td><td><b>10 / 20 / 70</b></td><td>10 / 30 / 60, or 10 / 10 / 80</td></tr>
     </tbody>
   </table></div>
-  <div class="note"><b>Guides disagree here.</b> Kingshot Mastery and Mobalyst use 1/10/89 from Gen 4 on.<sup class="src"><a href="#s1">1</a>,<a href="#s6">6</a></sup> Two other guides recommend 10/10/80 for most players.<sup class="src"><a href="#s3">3</a>,<a href="#s4">4</a></sup> Ralyvora says many Gen 4+ leaders with T11 cavalry or advanced Roman research do better with 25–35% cavalry.<sup class="src"><a href="#s7">7</a></sup> The kingshotguide.org calculator suggested about 3/27/70 for its example.<sup class="src"><a href="#s8">8</a></sup> <b>The fix:</b> each leader tests a couple of splits in the march preview, then posts their ratio, and joiners follow it.</div>
+  <div class="note">From <a href="#s1">[1]</a>, <a href="#s6">[6]</a> and <a href="#s7">[7]</a>. Two other guides use 10/10/80 for most players.<sup class="src"><a href="#s3">3</a>,<a href="#s4">4</a></sup> Archer share goes up as heroes get stronger, so later generations shift toward 80–90% archers.<sup class="src"><a href="#s6">6</a></sup> <b>The fix for the disagreement:</b> each leader tests a couple of splits in the march preview, then posts their ratio, and joiners follow it.</div>
   <p><b>Joiners:</b> your troops fight with the leader's stats and the leader's hero bonuses, so match the ratio your leader posts. If no ratio is posted, use the table above for your generation. Send your highest tier first.</p>
 </section>
 
@@ -204,7 +220,7 @@
     <div class="card">
       <h3>Skills to upgrade</h3>
       <ul>
-        <li><b>Everyone:</b> the <b>first expedition skill</b> of your joiner hero (Chenko, Amadeus, Yeonwoo, Amane or Margot). Each level adds +5%, up to +25% at level 5.<sup class="src"><a href="#s1">1</a></sup> For free-to-play, Chenko's first skill is the priority.<sup class="src"><a href="#s1">1</a></sup></li>
+        <li><b>Everyone:</b> the <b>first expedition skill</b> of your joiner hero (Chenko, Amadeus, Yeonwoo or Amane). Each level adds +5%, up to +25% at level 5.<sup class="src"><a href="#s1">1</a></sup> For free-to-play, Chenko's first skill is the priority.<sup class="src"><a href="#s1">1</a></sup></li>
         <li>Level 5 matters a lot: it decides whether your skill makes it into the 4 slots.</li>
         <li><b>Leaders:</b> all three expedition skills on all three of your hosting heroes.</li>
         <li>Don't put shards into the 2nd and 3rd skills of a hero you only use to join. They never fire.<sup class="src"><a href="#s3">3</a></sup></li>
@@ -301,7 +317,7 @@
     <div class="card">
       <h3>Every rally</h3>
       <ol>
-        <li><b>Slot 1:</b> your best joiner hero (Chenko, Amadeus, Yeonwoo, Amane, Margot). Slots 2 and 3: any heroes for march size.</li>
+        <li><b>Slot 1:</b> your best joiner hero (Chenko, Amadeus, Yeonwoo, Amane). Slots 2 and 3: any heroes for march size.</li>
         <li>No good slot-1 hero? <b>Join with no hero</b> rather than a useless skill.<sup class="src"><a href="#s2">2</a>,<a href="#s6">6</a></sup></li>
         <li>Use the leader's ratio and stay under the cap.</li>
         <li>Use every march you have, and rejoin the moment troops come home.</li>
@@ -406,8 +422,7 @@
       <div class="field">
         <label for="gen">Hero generation of our kingdom</label>
         <select id="gen">
-          <option value="1">Gen 1</option><option value="2">Gen 2</option><option value="3">Gen 3</option>
-          <option value="4" selected>Gen 4</option><option value="5">Gen 5</option><option value="6">Gen 6</option><option value="7">Gen 7+</option>
+          <option value="1">Gen 1</option><option value="2" selected>Gen 2</option>
         </select>
       </div>
       <div class="field joinerOnly">

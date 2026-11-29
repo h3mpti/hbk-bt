@@ -28,10 +28,9 @@
   // Joiner slot-1 heroes, best first. g: L = lethality, A = attack, C = chance-based.
   var JOIN_HEROES = [
     { n: "Chenko", g: "L" }, { n: "Amadeus", g: "L" }, { n: "Yeonwoo", g: "L" },
-    { n: "Amane", g: "A" }, { n: "Margot", g: "A" }, { n: "Luna", g: "A" },
-    { n: "Wee & Woo", g: "?" }, { n: "Ava", g: "?" }, { n: "Vivian", g: "?" },
+    { n: "Amane", g: "A" },
     { n: "Hilde", g: "A", weak: true },
-    { n: "Marlin", g: "C" }, { n: "Zoe", g: "C" }, { n: "Jaeger", g: "C" }, { n: "Petra", g: "C" }, { n: "Rosa", g: "C" }
+    { n: "Marlin", g: "C" }, { n: "Zoe", g: "C" }
   ];
 
   function joinerCap(l) {
@@ -270,12 +269,12 @@
           (full >= 1 ? "If rallies are full and others are waiting for a spot, send <b>" + full + " full march" + (full === 1 ? "" : "es") + "</b> instead. If rallies have empty spots, send all " + marches + "." : "Every troop still counts, so send them.")]);
       }
       if (!owned().length) notes.push(["", "Tick the heroes you own to see which one goes in slot 1 of each march."]);
-      else notes.push(["good", "Put each slot-1 hero in a <b>different</b> rally. Pick rallies that still need your hero's kind: Lethality (Chenko, Amadeus, Yeonwoo) or Attack (Amane, Margot)."]);
+      else notes.push(["good", "Put each slot-1 hero in a <b>different</b> rally. Pick rallies that still need your hero's kind: Lethality (Chenko, Amadeus, Yeonwoo) or Attack (Amane)."]);
     } else {
       var rallyCap = num("rallyCap"), joiners = Math.max(1, Math.round(num("joiners")) || SPOTS);
       var capPer = Math.max(0, Math.floor((rallyCap - sentEach) / joiners / 1000) * 1000);
       notes.push(["good", "<b>Joiner cap: " + fmt(capPer) + "</b>. That fits " + joiners + " joiners: (" + fmt(rallyCap) + " − " + fmt(sentEach) + ") ÷ " + joiners + ", rounded down. Post it in chat and put it in the leader list."]);
-      notes.push(["", "Heroes to lead with in Gen " + (gen >= 7 ? "7+" : gen) + ": <b>" + LEAD_HEROES[gen] + "</b>."]);
+      notes.push(["", "Heroes to lead with in Gen " + gen + ": <b>" + LEAD_HEROES[gen] + "</b>."]);
     }
     if (sentEach && arcPct < 65) notes.push(["bad", "Only " + Math.round(arcPct) + "% archers. Guides recommend 70–90% archers from Gen 2 on. Training archers is the best way to raise your bear damage."]);
 
