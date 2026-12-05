@@ -14,6 +14,8 @@ Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md).
 | `data/leaders.js` | **Rally leader list. Edit this by hand.** |
 | `app.js` | Leader list sorting/rotation and the send calculator |
 | `style.css` | Styles (light and dark mode) |
+| `import.js` | Screenshot import for the planner (reads numbers on the player's device, nothing uploaded) and the optional "Send my numbers" box |
+| `roster/` | Google Apps Script for the private roster Sheet. Setup: [`roster/SETUP.md`](roster/SETUP.md) |
 
 ## Updating the rally leader list
 

@@ -174,3 +174,24 @@ button.small { font: inherit; font-size: .88rem; font-weight: 600; padding: 8px 
 .field .seg { align-self: flex-start; }
 #leaderTable td:nth-child(3) { white-space: nowrap; }
 #leaderTable td:nth-child(8) { min-width: 180px; }
+
+/* screenshot import + send to planners */
+.card.imp { margin-bottom: 16px; }
+.card.imp h3 { margin: .2rem 0 .6rem; }
+.card.imp h4 { margin: 1rem 0 .2rem; font-size: .95rem; }
+.card.imp .hint { font-size: .8rem; color: var(--faint); }
+.imp-steps { margin: 0 0 12px; }
+.imp-steps .hint { display: block; }
+.imp-pick { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: .92rem; padding: 10px 16px; border-radius: 9px; background: var(--accent); color: var(--accent-ink); cursor: pointer; min-height: 44px; }
+.imp-pick input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.imp-pick:focus-within { outline: 2px solid var(--text); outline-offset: 2px; }
+.imp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; margin: 8px 0 14px; }
+.imp-row { display: flex; gap: 10px; align-items: center; background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
+.imp-row.unsure { border-color: var(--warn); }
+.imp-row img { width: 104px; height: auto; border-radius: 6px; flex: none; background: #fff; }
+.imp-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; min-width: 0; flex: 1; }
+.imp-fields input, .imp-fields .hint { grid-column: 1 / -1; }
+.imp-fields input, .imp-fields select, .imp input[type=text], .imp input[type=password], .imp-single input {
+  font: inherit; font-size: .92rem; background: var(--bg); color: var(--text); border: 1px solid var(--line-2); border-radius: 8px; padding: 7px 9px; min-height: 38px; width: 100%; }
+.imp-single { margin-bottom: 12px; }
+#sendBtn:disabled { opacity: .6; cursor: default; }
