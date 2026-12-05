@@ -4,6 +4,8 @@ Bear Trap guide for HBK, Kingshot Kingdom 2525: heroes, troop ratios, rally lead
 
 Plain HTML, CSS and JavaScript. No build step.
 
+Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Files
 
 | File | What it is |
