@@ -4,7 +4,7 @@ Rules for any Claude working in this repo. Several alliance members help with th
 
 ## What this is
 
-The HBK Bear Trap guide for Kingshot, Kingdom 2525, published on GitHub Pages at https://h3mpti.github.io/hbk-bt/. It covers **Bear Trap 1 (BT1)** only. The goal is maximum alliance damage with a fair share for every member, not only the top players.
+The HBK Bear Trap guide for Kingshot, Kingdom 2525, published on GitHub Pages at https://h3mpti.github.io/hbk-bt/. The main guide covers **Bear Trap 1 (BT1)** only. `eternitys-reach.html` is a separate page for the Eternity's Reach event. The goal is maximum alliance damage with a fair share for every member, not only the top players.
 
 BT2 has different rules (wave times 30:00 / 28:30 / 27:00, top-down joining, 100K leader / 62K joiner caps). BT1 adapts them because it has fewer top players. Never copy BT2 rules into the site as if they were BT1.
 
@@ -15,6 +15,7 @@ Plain static HTML, CSS and JavaScript. No build step, no framework, no dependenc
 | File | What it is |
 | --- | --- |
 | `index.html` | All guide content, split into views: Today, Guide, Leaders, Planner |
+| `eternitys-reach.html` | Eternity's Reach event guide (own page, same style, linked from Today) |
 | `data/leaders.js` | Rally leader list, hand-edited by members (format documented at the top of the file) |
 | `app.js` | View switching, leader sorting and rotation, calculators, planner |
 | `style.css` | Dark HUD design and phone tab bar |

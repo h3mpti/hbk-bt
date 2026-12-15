@@ -28,6 +28,7 @@ Nothing goes live until Max reviews and merges it, so you can't break the site b
 | File | What it is |
 | --- | --- |
 | `index.html` | All the guide text (Today, Guide, Leaders, Planner) |
+| `eternitys-reach.html` | The Eternity's Reach event guide |
 | `data/leaders.js` | The rally leader list. Instructions are at the top of the file |
 | `app.js` | Code for leader sorting, rotation and the calculators |
 | `style.css` | Colors and layout |

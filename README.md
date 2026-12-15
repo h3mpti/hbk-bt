@@ -11,6 +11,7 @@ Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md).
 | File | What it is |
 | --- | --- |
 | `index.html` | The guide (all sections) |
+| `eternitys-reach.html` | Eternity's Reach event guide |
 | `data/leaders.js` | **Rally leader list. Edit this by hand.** |
 | `app.js` | Leader list sorting/rotation and the send calculator |
 | `style.css` | Styles (light and dark mode) |
