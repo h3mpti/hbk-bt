@@ -9,19 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="app">
 
-<aside class="side" aria-label="Main">
-  <a class="brand" href="index.html#today">HBK<span class="slash"> / </span>BEAR TRAP</a>
-  <nav class="tabs">
-    <a class="tab" href="index.html#today"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Today</span></a>
-    <a class="tab" href="index.html#guide"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg><span>Guide</span></a>
-    <a class="tab" href="index.html#leaders"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M16 4a3 3 0 0 1 0 6M21 20c0-2.5-1.5-4.2-4-4.8"/></svg><span>Leaders</span></a>
-    <a class="tab" href="index.html#planner"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Planner</span></a>
-  </nav>
+<aside class="side no-tabs" aria-label="Main">
+  <a class="brand" href="#er">HBK<span class="slash"> / </span>EVENTS</a>
   <nav class="sub" aria-label="Eternity's Reach sections">
     <a href="#plan">Our plan</a><a href="#before">Before you start</a><a href="#skills">Skill path</a>
     <a href="#match">Minute by minute</a><a href="#veins">Veins &amp; copper</a><a href="#heroes">Heroes &amp; marches</a>
@@ -31,7 +25,14 @@
 </aside>
 
 <main class="content">
-<header class="mtop"><a class="brand" href="index.html#today">HBK<span class="slash"> / </span>EVENTS</a><a class="chip" href="index.html#today" style="text-decoration:none">← Bear Trap</a></header>
+<header class="mtop"><a class="brand" href="index.html#today">HBK<span class="slash"> / </span>EVENTS</a><span class="chip">Gen 2</span></header>
+<nav class="areas" aria-label="Events">
+  <a href="index.html">Bear Trap</a>
+  <a href="eternitys-reach.html" aria-current="page" class="on">Eternity's Reach</a>
+  <span class="soon" title="Coming soon">Viking Vengeance <small>Coming soon</small></span>
+  <span class="soon" title="Coming soon">Swordland Showdown <small>Coming soon</small></span>
+  <span class="soon" title="Coming soon">Tri-Alliance Clash <small>Coming soon</small></span>
+</nav>
 
 <div class="view active" id="er">
   <header class="view-head">
@@ -227,7 +228,7 @@
       <li>Mainly <b>Governor Charm materials</b> (Charm Designs and Charm Guides), plus gems and chests. More Copper means a better rank and more rewards.<sup class="src"><a href="#e1">1</a>,<a href="#e2">2</a></sup></li>
       <li>Later, if our kingdom unlocks the Master <b>Isnor</b>, two of his skills give extra charm materials when you reach <b>200,000 Copper</b> in one match.<sup class="src"><a href="#e1">1</a>,<a href="#e5">5</a></sup></li>
     </ul>
-    <p>Charms add to your Bear Trap stats too, so Eternity's Reach helps the whole alliance. See <a href="index.html#gear">Gear &amp; charms</a> in the Bear Trap guide.</p>
+    <p>Charms add to your Bear Trap stats too, so Eternity's Reach helps the whole alliance. See <a href="advanced.html#gear">Gear &amp; charms</a> in the advanced Bear Trap guide.</p>
   </section>
 
   <section id="sources">

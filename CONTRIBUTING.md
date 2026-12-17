@@ -27,13 +27,14 @@ Nothing goes live until Max reviews and merges it, so you can't break the site b
 
 | File | What it is |
 | --- | --- |
-| `index.html` | All the guide text (Today, Guide, Leaders, Planner) |
+| `index.html` | The simple guide (Hunt day, Starter, Joiner, Leader jobs) |
+| `advanced.html` | The older detailed guide, kept for later |
 | `eternitys-reach.html` | The Eternity's Reach event guide |
-| `data/leaders.js` | The rally leader list. Instructions are at the top of the file |
+| `data/leaders.js` | The rally leader list (advanced guide). Instructions are at the top of the file |
 | `app.js` | Code for leader sorting, rotation and the calculators |
 | `style.css` | Colors and layout |
 
-Most text fixes go in `index.html`. Leader updates go in `data/leaders.js`.
+Most text fixes go in `index.html` (simple guide) or `advanced.html`. Leader updates go in `data/leaders.js`.
 
 ## Rules
 
