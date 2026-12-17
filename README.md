@@ -10,10 +10,12 @@ Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The guide (all sections) |
+| `index.html` | The simple guide (Hunt day, Starter, Joiner, Leader jobs) |
+| `simple.js` | Tab switching for the simple guide |
+| `advanced.html` | The older detailed guide, kept for later (leader list, planner) |
 | `eternitys-reach.html` | Eternity's Reach event guide |
-| `data/leaders.js` | **Rally leader list. Edit this by hand.** |
-| `app.js` | Leader list sorting/rotation and the send calculator |
+| `data/leaders.js` | **Rally leader list (advanced guide). Edit this by hand.** |
+| `app.js` | Leader list sorting/rotation and the send calculator (advanced guide) |
 | `style.css` | Styles (light and dark mode) |
 
 ## Updating the rally leader list
@@ -37,7 +39,7 @@ The repository must be public for Pages on a free GitHub account.
 
 ## After changing style.css or app.js
 
-Browsers cache these files for about 10 minutes. When you change `style.css` or `app.js`, bump the `?v=` number on their lines in `index.html` (e.g. `style.css?v=3` → `style.css?v=4`) so everyone gets the new version right away.
+Browsers cache these files for about 10 minutes. When you change `style.css` or `app.js`, bump the `?v=` number on their lines in the HTML pages (`index.html`, `advanced.html`, `eternitys-reach.html`) (e.g. `style.css?v=3` → `style.css?v=4`) so everyone gets the new version right away.
 
 ## Preview locally
 
