@@ -13,5 +13,6 @@
     else target.scrollIntoView();
   }
   window.addEventListener("hashchange", route);
+  window.addEventListener("load", route); // undo the browser's own jump to #view on first load
   route();
 })();

@@ -13,7 +13,7 @@ Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md).
 | `index.html` | The simple guide (Hunt day, Starter, Joiner, Leader jobs) |
 | `simple.js` | Tab switching for the simple guide |
 | `advanced.html` | The older detailed guide, kept for later (leader list, planner) |
-| `eternitys-reach.html` | Eternity's Reach event guide |
+| `eternitys-reach.html` | Eternity's Reach event guide (switch events with the bar at the top of every page) |
 | `data/leaders.js` | **Rally leader list (advanced guide). Edit this by hand.** |
 | `app.js` | Leader list sorting/rotation and the send calculator (advanced guide) |
 | `style.css` | Styles (light and dark mode) |

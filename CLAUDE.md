@@ -19,10 +19,12 @@ Plain static HTML, CSS and JavaScript. No build step, no framework, no dependenc
 | `index.html` | Simple guide, views: Hunt day, Starter, Joiner, Leader jobs |
 | `simple.js` | View switching for `index.html` |
 | `advanced.html` | Older detailed guide ("for later"): Today, Guide, Leaders, Planner |
-| `eternitys-reach.html` | Eternity's Reach event guide (own page, same style) |
+| `eternitys-reach.html` | Eternity's Reach event guide (own page, same style, no phone tab bar) |
 | `data/leaders.js` | Rally leader list used by `advanced.html` (format documented at the top of the file) |
 | `app.js` | For `advanced.html`: view switching, leader sorting and rotation, calculators, planner |
 | `style.css` | Dark HUD design and phone tab bar, shared by all pages |
+
+Every page starts with the same **event switcher** (`<nav class="areas">`): Bear Trap, Eternity's Reach, and "Coming soon" events (Viking Vengeance, Swordland Showdown, Tri-Alliance Clash). To add an event guide, make a new page like `eternitys-reach.html`, then in the switcher on every page turn its `<span class="soon">` into a link (`<a href="...">`). The current page's link has `class="on" aria-current="page"`.
 
 When you change `style.css`, bump its `?v=` number in all three HTML pages. When you change `app.js` or `data/leaders.js`, bump it in `advanced.html`; for `simple.js`, in `index.html`. That makes browsers drop the cached copy.
 

@@ -114,6 +114,7 @@
     else target.scrollIntoView();
   }
   window.addEventListener("hashchange", route);
+  window.addEventListener("load", route); // undo the browser's own jump to #view on first load
 
   document.querySelectorAll(".trapName").forEach(function (e) { e.textContent = DATA.trapName || "Bear Trap 1"; });
   $("ruleLeaderMarch").textContent = k(LEADER_MARCH);
