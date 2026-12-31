@@ -91,11 +91,6 @@
       d.appendChild(t); d.appendChild(n); box.appendChild(d);
     });
     if (!list.length) box.textContent = "Add leaders in data/leaders.js";
-    var caps = list.map(joinerCap).filter(Boolean);
-    if (caps.length) {
-      var lo = Math.min.apply(null, caps), hi = Math.max.apply(null, caps);
-      $("todayCap").textContent = lo === hi ? k(lo) : k(lo) + "–" + k(hi);
-    }
     var nh = DATA.nextHunt;
     $("nextHunt").innerHTML = "";
     $("nextHunt").textContent = nh ? nh : "Time TBA";

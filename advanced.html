@@ -56,11 +56,11 @@
       </div>
       <div class="stats">
         <div class="stat"><div class="label">Leader march</div><div class="val" id="ruleLeaderMarch">100K</div></div>
-        <div class="stat hi"><div class="label">Joiner cap</div><div class="val" id="todayCap">62K</div></div>
+        <div class="stat hi"><div class="label">Joiner limit</div><div class="val">75K</div></div>
       </div>
     </div>
     <div class="timeline" id="waveTimeline"></div>
-    <p class="banner-note">Caps differ per leader. Check the <a href="#leaders">leader list</a> before you join.</p>
+    <p class="banner-note">75K is the most a joiner sends. Smaller rallies can have a lower cap: check the <a href="#leaders">leader list</a> before you join.</p>
   </section>
 
   <section id="rules">
@@ -347,7 +347,7 @@
     <tbody>
       <tr><td>Waves 90 s apart</td><td><span class="tag s">Matches</span> Rallies spaced about 60–90 s, not all at once.<sup class="src"><a href="#s1">1</a>,<a href="#s7">7</a></sup></td><td>Keep. Wave size depends on how many joiners are online (planner above).</td></tr>
       <tr><td>Join top down, no cherry-picking</td><td><span class="tag s">Matches</span> Join the topmost open rally so rallies fill in order.<sup class="src"><a href="#s6">6</a></sup></td><td>Keep.</td></tr>
-      <tr><td>Leader 100K, joiners 62K</td><td><span class="tag s">Matches</span> Cap = (rally capacity − leader march) ÷ joiners.<sup class="src"><a href="#s7">7</a></sup> 100K + 14 × 62K = 968K, so 62K is right for a rally capacity of about 968K.</td><td>Adapt. Each leader's cap is worked out from <i>their</i> rally capacity in the leader list.</td></tr>
+      <tr><td>Leader 100K, joiners 62K</td><td><span class="tag s">Matches</span> Cap = (rally capacity − leader march) ÷ joiners.<sup class="src"><a href="#s7">7</a></sup> 100K + 14 × 62K = 968K, so 62K is right for a rally capacity of about 968K.</td><td>Changed: the Bear Trap 1 joiner limit is now <b>75K</b>. 14 full joiners then need a rally capacity of 1,150K (100K + 14 × 75K). For smaller rallies, each leader's cap is worked out from <i>their</i> rally capacity in the leader list.</td></tr>
       <tr><td>Heroes Amane, Yeonwoo, Chenko or troops only</td><td><span class="tag s">Matches</span> All guides rank these top. Amadeus is just as good.<sup class="src"><a href="#s1">1</a>,<a href="#s3">3</a>,<a href="#s6">6</a></sup> Mixing 2 Lethality + 2 Attack heroes is about 12.5% better.<sup class="src"><a href="#s3">3</a></sup></td><td>Keep, and add Amadeus.</td></tr>
       <tr><td>5K infantry per march</td><td><span class="tag s">Matches</span> Community tests keep about 5K infantry. Tested, not official.<sup class="src"><a href="#s6">6</a>,<a href="#s7">7</a></sup></td><td>Keep.</td></tr>
       <tr><td>Presets 5/10/55, 5/15/50, 5/25/40, 5/30/35 (K)</td><td><span class="tag b">Partly</span> The first two (about 80% and 70% archers) match guide ratios. The last two are only 50–57% archers, less than any guide recommends after Gen 1.<sup class="src"><a href="#s1">1</a>,<a href="#s6">6</a></sup> They also add up to 70K, which is more than the 62K cap.</td><td>Replace with the formation planner: it spreads your archers evenly over all your marches, and fits the cap.</td></tr>
@@ -438,7 +438,7 @@
       </div>
       <div class="field joinerOnly">
         <label for="cap">Joiner cap</label>
-        <input id="cap" type="number" min="0" step="1000" value="62000">
+        <input id="cap" type="number" min="0" step="1000" value="75000">
         <span class="hint">From the leader list or the leader's message. 0 = no cap.</span>
       </div>
       <div class="field joinerOnly">
@@ -509,6 +509,6 @@
 <footer>Made for HBK, Kingdom 2525. Fan-made, not affiliated with Kingshot or Century Games.</footer>
 </main>
 </div>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
